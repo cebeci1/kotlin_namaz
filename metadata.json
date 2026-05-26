@@ -1,0 +1,6 @@
+{
+  "name": "Namaz ve Hatim Kardeşliği",
+  "description": "5 vakit namaz takibi, akıllı uyarı sistemi, eş zamanlı hatim kardeşliği grupları ve reklamsız abonelik sistemi içeren yenilikçi ibadet asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

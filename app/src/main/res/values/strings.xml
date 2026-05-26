@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Namaz &amp; Hatim</string>
+    <string name="prayer_times">Namaz Vakitleri</string>
+    <string name="hatim_brotherhood">Hatim Kardeşliği</string>
+    <string name="subscription_premium">Abonelik &amp; Premium</string>
+    <string name="settings">Ayarlar</string>
+</resources>
